@@ -25,7 +25,7 @@ pipeline {
     {
         steps
         {
-            dir('lab4-lac')
+            dir('lab4-iac')
             {
                 script
                 {
@@ -40,7 +40,7 @@ pipeline {
     {
         steps
         {
-            dir('lab4-lac')
+            dir('lab4-iac')
             {
                 sh 'terraform apply -input=false tf.plan'
             }
